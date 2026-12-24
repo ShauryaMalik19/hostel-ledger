@@ -1,0 +1,64 @@
+/* The colours, sizes and font from DESIGN.md. Change them only here. */
+
+@font-face {
+  font-family: "Anek Latin";
+  src: url("../assets/fonts/anek-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122, U+2212;
+}
+
+/* This second file holds the ₹ sign and accented letters. */
+@font-face {
+  font-family: "Anek Latin";
+  src: url("../assets/fonts/anek-latin-ext.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+20A0-20AB, U+20AD-20C4;
+}
+
+:root {
+  color-scheme: dark;
+
+  --page: #0D0F12;
+  --panel: #1A1D22;
+  --button: #2B3038;
+  --line: #343943;
+  --text: #F4F5F7;
+  --text-2: #B3B9C2;
+  --get: #6FDD9B;
+  --owe: #FF9A7A;
+  --action: #FFB52E;
+  --on-action: #17130A;
+
+  /* Lucide's chevron-down, for select boxes. Its colour is --text-2. */
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B3B9C2' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+  --side: 16px;
+  --gap: 14px;
+  --inside: 20px;
+  --panel-corner: 24px;
+  --button-corner: 20px;
+
+  /* Space the phone needs for its notch and home bar. Zero on other devices. */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+}
+
+/* The light theme. js/theme.js puts data-theme on the page. */
+:root[data-theme="light"] {
+  color-scheme: light;
+
+  --page: #F1F2F4;
+  --panel: #FFFFFF;
+  --button: #E6E8EC;
+  --line: #D5D8DE;
+  --text: #15181C;
+  --text-2: #565D68;
+  --get: #127340;
+  --owe: #B23A14;
+
+  --chevron: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23565D68' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+}

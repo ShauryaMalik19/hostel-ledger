@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Hostel Ledger</title>
+  <!-- viewport-fit=cover lets the page use the whole iPhone screen, behind the notch. -->
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <!-- Only files from this project may load, so nothing can be sent to another site. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0D0F12">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="Track what friends owe you and what you owe them.">
+  <!-- Chooses dark or light before anything is drawn. -->
+  <script src="js/theme.js"></script>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="assets/icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-title" content="Hostel Ledger">
+  <link rel="preload" href="assets/fonts/anek-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/app.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <main id="app"></main>
+  <div id="toast" role="status"></div>
+  <noscript>Hostel Ledger needs JavaScript to run.</noscript>
+</body>
+</html>
